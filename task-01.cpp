@@ -9,12 +9,5 @@ int main() {
 		sum += i;
 	}
 	cout << "Sum : " << sum;
-
-
-
-
-
-
-
 	return 0;
 }
